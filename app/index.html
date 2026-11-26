@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger is a household budget planner: track spending, set monthly budgets, save toward goals, and see where the money goes — all offline, in your browser.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/" aria-label="HomeLedger — home">
+      <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="#1e6b47"/><path d="M9 17.5 16 11l7 6.5v6a1.5 1.5 0 0 1-1.5 1.5h-3v-5.5h-5V25h-3A1.5 1.5 0 0 1 9 23.5z" fill="#faf7f1"/></svg>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">Household budget planner</span>
+    </a>
+    <p class="month-label">November 2026 · The Rivera household</p>
+  </div>
+  <nav class="site-nav" aria-label="Main sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="site-footer">
+  <p>HomeLedger keeps your budget on your own device — figures are stored in this
+  browser only, nothing leaves it.</p>
+  <p><button type="button" id="reset-data" class="link-button">Reset sample data</button>
+  · Sample household figures for November 2026.</p>
+</footer>
+</body>
+</html>
